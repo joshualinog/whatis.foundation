@@ -1,6 +1,6 @@
 {
-  "title": "WH2 — What",
-  "long_title": "WH2, What, The Raqia, The Prism, The Throne of Creation, Creation is a Throne",
+  "title": "WH1 — Who",
+  "long_title": "WH1, Who, The Raqia, The Prism, The Throne of Creation, Creation is a Throne",
   "number": 9,
   "part_parent": 2,
   "short_description": "",
@@ -25,8 +25,8 @@
   "base_body": "",
   "type": "base",
   "issue": {
-    "number": 91,
-    "url": "https://github.com/joshualinog/whatis.foundation/issues/91",
-    "updated_at": "2026-10-06T16:00:59Z"
+    "number": 90,
+    "url": "https://github.com/joshualinog/whatis.foundation/issues/90",
+    "updated_at": "2026-12-18T13:45:06Z"
   }
 }
