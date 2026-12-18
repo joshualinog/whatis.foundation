@@ -24,7 +24,7 @@ function loadSynced() {
 
 function kindOf(number) {
   if (number === 0) return 'intro';
-  if (number === 30) return 'nexus';
+  if (number === 1) return 'yeshua';
   if (number === 101) return 'ceremony';
   return 'part';
 }

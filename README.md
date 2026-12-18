@@ -5,8 +5,8 @@ Website for the Foundation course: **102 bases** (0–101) in five parts, built 
 | Where | What |
 |---|---|
 | Base 0 | Introduction (Eldad) |
-| Division 1 — The Beginning Elements | Part 1 bases 1–7 · Part 2 bases 8–12 · Part 3 bases 13–22 · Part 4 bases 23–29 |
-| Base 30 | The nexus: Jesus, the only foundation |
+| Base 1 | Yeshua, the peak and the starting place (a jumbotron ahead of Part 1) |
+| Division 1 — The Beginning Elements | Part 1 bases 2–8 · Part 2 bases 9–13 · Part 3 bases 14–23 · Part 4 bases 24–30 |
 | Division 2 — The Main Course | Part 5 bases 31–100 |
 | Base 101 | Laying on of hands (Medad) |
 
@@ -27,7 +27,7 @@ The homepage is a masonry of base cards grouped by part; each card opens `/bases
 3. Saving the issue runs `scripts/sync-issues.js` (workflows *Issue Event Sync* and the nightly *Sync Issues to Data*). It parses the body, validates it with the matching Zod schema and commits the JSON; that commit rebuilds and deploys the site. A body with an error is skipped with an Actions error annotation, and the previous version stays live.
 4. `src/data/bases.js` and `src/data/course.js` merge the synced content with the canonical titles (`src/data/base-titles.json`, issue #184) and the course structure (`src/content/course-defaults.js`), so every page exists even before any content is written.
 
-The schema is the Zod file in the *Foundation Course YAML Front Matter Schema* PDF (`.github/ai chat ref/`), ported to `scripts/lib/schema.js`. Its one deviation: `part_parent` is optional for bases 0, 30 and 101, which belong to no part.
+The schema is the Zod file in the *Foundation Course YAML Front Matter Schema* PDF (`.github/ai chat ref/`), ported to `scripts/lib/schema.js`. Its one deviation: `part_parent` is optional for bases 0, 1 and 101, which belong to no part.
 
 ## The tag language
 

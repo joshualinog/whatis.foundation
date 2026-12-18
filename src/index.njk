@@ -21,6 +21,21 @@ title: "whatis.foundation"
     </div>
   </section>
 
+  {# Base 1 — Yeshua, the peak and the starting place of Foundation (issue #218) #}
+  {% set yeshua = bases[1] %}
+  <section id="yeshua" aria-labelledby="yeshua-heading" class="mb-20">
+    <div class="overflow-hidden rounded-3xl bg-gradient-to-br {{ yeshua.accent.gradient }} px-8 py-14 text-white shadow-soft sm:px-12 sm:py-20">
+      <p class="text-sm font-semibold uppercase tracking-[0.35em] {{ yeshua.accent.label }}">Base {{ yeshua.number }} · The Peak · The Beginning of Foundation</p>
+      <h2 id="yeshua-heading" class="mt-4 text-4xl font-semibold tracking-tight sm:text-6xl">Yeshua</h2>
+      <p class="mt-2 text-lg {{ yeshua.accent.label }}">The only foundation that can be laid (1 Corinthians 3:10–17)</p>
+      <div class="mt-8 max-w-3xl space-y-4 text-lg leading-8 text-white/95">
+        <p>We begin at the peak. Once we regarded Messiah according to the flesh, but now we regard him that way no longer (2 Corinthians 5:16). We start by seeing Yeshua outwardly, as the Word who became flesh and tabernacled among us (John 1:14).</p>
+        <p>Everything after Base 1 is an unpacking of him: the beginning elements, then the main course.</p>
+      </div>
+      <p class="mt-8"><a href="{{ yeshua.url }}" class="inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-slate-900 hover:bg-yellow-50">Begin with Base 1 →</a></p>
+    </div>
+  </section>
+
   {% for division in course.divisions %}
   <section id="division-{{ division.number }}" aria-labelledby="division-{{ division.number }}-heading" class="mb-20">
     <header class="mb-10 border-l-4 border-brand-500 pl-6">
@@ -60,13 +75,6 @@ title: "whatis.foundation"
     </section>
     {% endfor %}
 
-    {# Base 30 — the nexus sits between the two divisions #}
-    {% if division.number == 1 %}
-    <section id="nexus" aria-labelledby="nexus-heading" class="mt-20">
-      <h2 id="nexus-heading" class="mb-6 text-center text-sm uppercase tracking-[0.35em] text-brand-600">The Nexus: Jesus, the Only Foundation</h2>
-      <div class="mx-auto max-w-md">{{ baseCard(bases[30]) }}</div>
-    </section>
-    {% endif %}
   </section>
   {% endfor %}
 

@@ -3,20 +3,20 @@
 // Zod schema for a Foundation "base", ported from the final schema.ts in
 // "Foundation Course YAML Front Matter Schema.PDF" (issue #187). Field names,
 // defaults and ranges follow that file. The one deliberate deviation:
-// part_parent is optional for bases 0, 30 and 101, which sit outside the five
+// part_parent is optional for bases 0, 1 and 101, which sit outside the five
 // parts (the PDF's schema has no place for them).
 
 const { z } = require('zod');
 
 const BASE_MIN = 0;
 const BASE_MAX = 101;
-const PARTLESS_BASES = [0, 30, 101];
+const PARTLESS_BASES = [0, 1, 101];
 
 const PART_RANGES = [
-  { part: 1, from: 1, to: 7 },
-  { part: 2, from: 8, to: 12 },
-  { part: 3, from: 13, to: 22 },
-  { part: 4, from: 23, to: 29 },
+  { part: 1, from: 2, to: 8 },
+  { part: 2, from: 9, to: 13 },
+  { part: 3, from: 14, to: 23 },
+  { part: 4, from: 24, to: 30 },
   { part: 5, from: 31, to: 100 },
 ];
 

@@ -1,8 +1,8 @@
 // Structure of the Foundation course (issue #184).
 //
 //   Base 0            Introduction (Eldad)
-//   Division 1        The Beginning Elements — parts 1–4, bases 1–29
-//   Base 30           The Nexus — Jesus / Yeshua, the only foundation
+//   Base 1            Yeshua — the peak and the starting place (issue #218)
+//   Division 1        The Beginning Elements — parts 1–4, bases 2–30
 //   Division 2        The Main Course — part 5, bases 31–100
 //   Base 101          Laying on of hands (Medad)
 //
@@ -18,8 +18,8 @@ const parts = [
     title: 'God Is Light',
     parable: 'God the King — the glory light man on the throne (Ezekiel 1)',
     mechanics: 'God',
-    from: 1,
-    to: 7,
+    from: 2,
+    to: 8,
     overview:
       'Part one is the most foundational. It is saturated in the identity of God as light and as love: the glory light being, like a man, seated on the throne. Yeshua is the light of the world, and light leads creation into a face-to-face encounter with God.',
     gradient: 'from-amber-500 to-orange-600',
@@ -31,8 +31,8 @@ const parts = [
     title: 'The Prism',
     parable: 'The tiled blue stone throne — the raqia, God’s throne and chariot',
     mechanics: 'The prism — God’s tool for travel',
-    from: 8,
-    to: 12,
+    from: 9,
+    to: 13,
     overview:
       'Part two introduces the raqia, the prism that is God’s tool for travel and the throne of creation. The five Ws — who, what, where, when, why — give the lexicon needed to understand the ten words.',
     gradient: 'from-violet-500 to-purple-700',
@@ -44,8 +44,8 @@ const parts = [
     title: 'The Two Tablets',
     parable: 'The ten words — the two sapphire tiles under His feet, God’s footstool',
     mechanics: 'The two tablets — the prism God gave us to travel',
-    from: 13,
-    to: 22,
+    from: 14,
+    to: 23,
     overview:
       'Part three is the ten words: two tablets, two tiles, ten toes. Heaven and earth walk in step, and the kingdom of heaven is made present on earth. These are the skeleton for all of the main training ahead.',
     gradient: 'from-sky-500 to-blue-700',
@@ -57,8 +57,8 @@ const parts = [
     title: 'The Rainbow Staircase',
     parable: 'The rainbow shooting through the raqia to the prophet — the seven spaces',
     mechanics: 'The seven spaces — a rainbow, a staircase of light',
-    from: 23,
-    to: 29,
+    from: 24,
+    to: 30,
     overview:
       'Part four is the rainbow, a staircase of light of seven spaces. Light passing through the prism descends from violet to red, mapping conscience, mind, heart, gut, members, people and earth onto the temple, from the Ark to the land of Israel.',
     gradient: 'from-emerald-500 to-teal-700',
@@ -113,10 +113,10 @@ const specials = {
     gradient: 'from-slate-600 to-slate-800',
     label: 'text-slate-200',
   },
-  30: {
-    role: 'The Nexus',
+  1: {
+    role: 'Yeshua',
     nickname: 'Jesus',
-    note: 'Jesus / Yeshua, the only foundation that can be laid (1 Corinthians 3:10–17) — the nexus between the two divisions.',
+    note: 'Jesus / Yeshua, the only foundation that can be laid (1 Corinthians 3:10–17) — the peak, and the starting place of Foundation.',
     gradient: 'from-yellow-500 to-amber-700',
     label: 'text-yellow-100',
   },
